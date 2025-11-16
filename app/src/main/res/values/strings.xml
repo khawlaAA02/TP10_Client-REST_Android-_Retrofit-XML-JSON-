@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name" translatable="false">restclient</string>
+    <string name="label_solde" translatable="false">Solde</string>
+    <string name="label_courant" translatable="false">COURANT</string>
+    <string name="label_epargne" translatable="false">EPARGNE</string>
+</resources>
